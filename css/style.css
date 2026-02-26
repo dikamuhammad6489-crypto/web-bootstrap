@@ -1,0 +1,339 @@
+/* navbar */
+.font_nama_web {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+    
+.font_banner_1 {
+    font-family: 'Baloo 2', cursive;
+    font-weight: bold;
+    font-size: 80px;
+    filter: brightness(200%);
+}
+.font_banner_2 {
+    font-family: 'Poppins', cursive;
+    font-size: 40px;
+}
+.style_nav {
+    background-color: transparent;
+    filter: brightness(100%);
+    transform: scale(100%) scale(1);
+    border-radius: 20px;
+    transition: background-color .3s ease-in-out, filter .3s ease-in-out, transform .3s ease-in-out, border-radius .3s ease-in-out;
+}
+.style_nav:hover {
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    filter: brightness(200%);
+    transition: background-color .3s ease-in-out, filter .3s ease-in-out, transform .3s ease-in-out, border-radius .3s ease-in-out;
+}
+.btn-search {
+    background-color: #FFC107;
+    color: black;
+    transform: scale(100%) scale(1);
+    filter: brightness(90%);
+    transition: transform 0.3s ease-in-out, background-color ease-in-out 0.3s, color ease-in-out 0.3s, filter ease-in-out 0.3s;
+}
+.btn-search:hover {
+    background-color: #FFC107;
+    transform: scale(110%) scale(1);
+    color: black;
+    font-weight: bold;
+    filter: brightness(200%);
+    transition: background-color ease-in-out 0.3s, color ease-in-out 0.3s, filter ease-in-out 0.3s, transform ease-in-out 0.3s;
+}
+/* body */
+body {
+    font-family: cursive, 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.main-bg {
+    background-color: rgb(114, 2, 114);
+}
+
+.main-color {
+    color: rgb(114, 2, 114) !important;
+    background:linear-gradient(
+        to right, 
+        #FFC107,
+        #FF6F00
+    ) !important;
+}
+
+/* banner */
+
+.banner {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../image/Banner 2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* promo */
+
+.bg_diskon {
+    background-color: white;
+    background-image: none;
+    transition: background-color .3s ease-in-out, background-image .3s ease-in-out;
+}
+.bg_diskon:hover {
+    background-image: url('../image/background-promo.png');
+    transition:background-image .3s ease-in-out;
+}
+.hovered-promo {
+    transition: .3s ease-in-out, filter 0.3s ease-in-out, background .3s ease-in-out, background-image .3s ease-in-out;
+    color : black;
+    filter: brightness(100%);
+    background: linear-gradient(
+        to left,
+        #FF7043,
+        #FB8C00
+    ) !important;
+}
+
+.hovered-promo:hover {
+    transform: scale(1.1);
+    filter: brightness(100%);
+    color :#FF7043;
+    background: none !important;
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out, background 0.3s ease-in-out, background-image 0.3s ease-in-out;
+}
+
+.bg-sering {
+    transition: .3s ease-in-out, filter 0.3s ease-in-out, background .3s ease-in-out, background-image .3s ease-in-out;
+    color : black;
+    filter: brightness(100%);
+    background: linear-gradient(
+        to left,
+        #FF7043,
+        #FB8C00
+    ) !important;
+}
+
+.bg-sering:hover {
+    transform: scale(1.1);
+    filter: brightness(100%);
+    color :#FF7043;
+    background: none !important;
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out, background 0.3s ease-in-out, background-image 0.3s ease-in-out;
+}
+
+.card-body{
+    background: linear-gradient(
+        to right,
+        #FFC107,
+        #FF6F00
+    );
+    color: black;
+    filter: brightness(90%);
+    transition: background ease-in-out 0.3s, color ease-in-out 0.3s, filter ease-in-out 0.3s;
+}
+
+.card-body:hover {
+    background: linear-gradient(
+        to left,
+        #FFC107,
+        #FF6F00
+    );
+    color:black;
+    filter: brightness(150%);
+    transition: background ease-in-out 0.3s, color ease-in-out 0.3s, filter ease-in-out 0.3s; 
+}
+.heading_card {
+    color: #000000;
+}
+.hovered-card {
+    transition: .3s;
+}
+
+.hovered-card:hover {
+    transform: scale(1.1);
+}
+
+.card-promo {
+    transition: .3s;
+    margin-bottom: 20px;
+}
+
+.card-promo:hover {
+    transform: scale(1.1);
+}
+
+.btn-promo {
+    transition: .3s;
+    background: linear-gradient(
+        to right,
+        #FFC107,
+        #FF6F00
+    );
+    color: black;
+    filter: brightness(90%);
+}
+.btn-promo:hover {
+    background: linear-gradient(
+        to left,
+        #FFC107,
+        #FF6F00
+    );
+    color: black;
+    filter: brightness(200%);
+    transition: background-color ease-in-out 0.3s, color ease-in-out 0.3s, transform ease-in-out 0.3s;
+    transform: scale(1.05) scale(1);
+}
+
+/* pelayanan */
+
+.pelayanan {
+    background: linear-gradient(
+        to left,
+        #FF7043,
+        #FB8C00
+    ) !important;
+}
+
+.pelayanan-content {
+    transition: .3s;
+}
+
+.pelayanan-content:hover {
+    transform: scale(1.1);
+}
+
+.pelayanan .icon-circle {
+    width: 90px;
+    height: 90px;
+    border: solid 2px;
+}
+
+/* menu favorit */
+
+.menu-favorit {
+    background-color: rgba(243, 243, 243);
+}
+
+.menu-favorit-content {
+    transition: .3s;
+}
+
+.menu-favorit-content:hover {
+    transform: scale(1.1);
+}
+
+
+/* testimony */
+.testimony {
+    background: linear-gradient(
+        to left,
+        #FF7043,
+        #FB8C00
+    ) !important;
+}
+
+.testimony-card {
+    background: rgba(173, 0, 0, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .3s;
+    height: 100%;
+    filter: brightness(100%);
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+    filter: brightness(400%);
+    transition: filter 0.3s ease-in-out, background-color 0.3s ease-in-out, border-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.testimony-card .quote-icon {
+    filter: brightness(90%);
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+.testimony-card .quote-icon .tesrimony-card h5 .author 
+.testimony-card p .stars:hover{
+    filter: brightness(300%);
+    transition: filter 0.3s ease-in-out;
+}
+
+.testimony-card h5 {
+    filter: brightness(90%);
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.testimony-card .author {
+    filter: brightness(90%);
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    filter: brightness(90%);
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    filter: brightness(90%);
+    color: #FFC107;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+/* subscribe */
+
+.subscribe-content {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* produk banner */
+.produk-banner {
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../image/banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.footer {
+    background-color: #595959;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: #fff;
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #FFC107;
+}
+.bg-footer {
+    transition: .3s ease-in-out, filter 0.3s ease-in-out, background .3s ease-in-out, background-image .3s ease-in-out;
+    filter: brightness(100%);
+    background: linear-gradient(
+        to left,
+        #FF7043,
+        #FB8C00
+    ) !important;
+}
+.bg-footer:hover {
+    filter: brightness(120%);
+    background: linear-gradient(
+        to right,
+        #FF7043,
+        #FB8C00
+    ) !important;
+    transition: filter 0.3s ease-in-out, background-color 0.3s ease-in-out, background-image 0.3s ease-in-out;
+}
